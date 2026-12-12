@@ -18,6 +18,9 @@
 - [カード紹介：1952年Topps ミッキー・マントル（SGC9.5）](https://toreka.pug-o.jp/topics/baseball-mantle-1952.html): カード紹介：1952年Topps #311マントル、2022年Heritage落札とルーキー定義の注意
 - [カード紹介：OP05-119 モンキー・D・ルフィ（ギア5）コミパラ](https://toreka.pug-o.jp/topics/onepiece-op05-119-luffy.html): カード紹介：同じ番号に通常SEC・パラレル・コミパラがある仕様の見分け
 - [カード紹介：がんばリーリエ SR 119/114](https://toreka.pug-o.jp/topics/pokemon-lillie-119.html): カード紹介：GXバトルブーストのSR、素体とPSA10の価格帯の違い
+- [カード紹介：T206 ホーナス・ワグナー（1909-11）](https://toreka.pug-o.jp/topics/baseball-t206-wagner.html): カード紹介：現存約50〜60枚と報じられるヴィンテージ、2022年Goldin非公開相対取引725万ドル
+- [カード紹介：かいりきリザードン（旧裏・初版マークなし）](https://toreka.pug-o.jp/topics/pokemon-kairiki-charizard.html): カード紹介：1996年第1弾初版の誤植版、かえんリザードンとの見分け
+- [カード紹介：OP01-120 シャンクス（コミパラ／シリアル）](https://toreka.pug-o.jp/topics/onepiece-op01-120-shanks.html): カード紹介：同じ番号の通常SEC・コミパラ・シリアル優勝記念仕様の見分け
 - [PSA鑑定ガイド](https://toreka.pug-o.jp/grading/): PSA鑑定ガイド: 第三者鑑定の仕組み・料金・出し方
 - [PSA・BGS・CGC・ARSの違い](https://toreka.pug-o.jp/grading/compare.html): PSA・BGS・CGC・ARSの違い: 鑑定機関の比較
 - [トレカの状態チェック](https://toreka.pug-o.jp/grading/condition-check.html): トレカの状態チェック: センタリング・白かけ・角・表面の見方、鑑定前の自己チェック、状態表記の注意
@@ -26,6 +29,7 @@
 - [トレカの売り方](https://toreka.pug-o.jp/sell/): トレカの売り方: 買取・フリマ・オークション比較、手数料と手取り、査定の流れ
 - [フリマ出品の梱包・発送](https://toreka.pug-o.jp/sell/packing.html): フリマ出品の梱包・発送: スリーブから補強まで、状態説明の書き方
 - [トレカを売ったときの税金](https://toreka.pug-o.jp/sell/tax.html): トレカを売ったときの税金: 譲渡所得・雑所得と確定申告の目安（一般解説、国税庁出典）
+- [買取査定の流れ](https://toreka.pug-o.jp/sell/appraisal.html): 買取査定の流れ: 本人確認・減額査定・キャンセル条件の読み方
 - [カード保管とスリーブの種類](https://toreka.pug-o.jp/keep/): カード保管とスリーブの種類: 湿度・直射日光、入れ物の使い分け、未開封BOX
 - [トレカ用語集](https://toreka.pug-o.jp/words/): トレカ用語集: シリアル・1/1・パラレル・コミパラ・旧裏・PSA10など
 - [運営者情報](https://toreka.pug-o.jp/about/): 運営者情報: サイト概要
