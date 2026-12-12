@@ -103,3 +103,18 @@ th{background:#f7ecd2;color:#5c3d00}
 .hb-nav a.nav-push,.hb-nav a.nav-main,.site-header .site-nav a.nav-push,.site-header .site-nav a.nav-main{background:var(--hb-accent);color:#fff}
 @media (min-width:728px){.hb-row1{height:56px}.hb-brand,.site-header .brand{min-height:56px}.hb-brand small,.site-header .brand small{display:inline}.hb-nav,.site-header .site-nav{mask-image:none;-webkit-mask-image:none}}
 @media (prefers-color-scheme:dark){.hb--toreka,.site-header{--hb-bg:#2a2317;--hb-ink:#f2e9d8;--hb-ink-soft:#c2b299;--hb-line:#cf8a00;--hb-accent:#e0aa3d;--hb-pill-bg:#3d3320;--hb-pill-ink:#f2e9d8;}}
+
+/* tech-audit-20261212: 横スクロール防止の全体ガード（個別クラス指定が優先） */
+img{max-width:100%;height:auto}
+
+/* 20261212 カード紹介・ハブ追加 */
+.yoten{background:#fbf0d8;color:#2b2118;border:2px solid var(--accent);border-radius:12px;padding:14px 18px;margin:16px 0}
+.yoten ul{margin:6px 0;padding-left:1.2em}
+.updated{font-size:.88rem;color:var(--muted);margin:0 0 8px}
+details.faq,details.more{background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+details.faq summary,details.more summary{cursor:pointer;font-weight:700;color:var(--ink)}
+dl.words dt{font-weight:700;margin-top:14px}
+dl.words dd{margin:2px 0 0 0}
+@media (prefers-color-scheme:dark){
+  .yoten{background:#332a16;color:#f2e9d8}
+}
