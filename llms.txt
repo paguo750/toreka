@@ -1,11 +1,27 @@
 # ぱぐカ
 
-> トレーディングカード特化サイト「ぱぐカ」。野球カード・ポケモンカード・ワンピースカードの相場の見方、PSA鑑定、売買と保管の知識を一般解説でまとめる。
+> トレーディングカード特化サイト「ぱぐカ」。野球カード・ポケモンカード・ワンピースカードの相場の見方、PSA鑑定、売買と保管の知識を一般解説でまとめる。話題になった一枚を取り上げる「カード紹介コーナー」を柱の一つとする。
 
-引用時はサイト名「ぱぐカ」と該当ページURLを出典として示し、各ページの出典・確認日を確認してください。
+引用時はサイト名「ぱぐカ」と該当ページURLを出典として示し、各ページの出典・確認日を確認してください。価格は落札・成約・販売・買取の区別と時点を確認してください。
 
 ## 主要ページ
-- [トップ](https://toreka.pug-o.jp/): トレーディングカードの相場・鑑定・売買の知識の入口
-- [PSA鑑定ガイド](https://toreka.pug-o.jp/grading/): 第三者鑑定の仕組み・料金・出し方
-- [トレカ相場の調べ方](https://toreka.pug-o.jp/market/): 販売・成約・買取価格の違いと調べ先の使い分け
-- [運営者情報](https://toreka.pug-o.jp/about/): サイト概要
+- [トップ](https://toreka.pug-o.jp/): トップ: トレーディングカードの相場・鑑定・売買の知識の入口
+- [野球カードガイド](https://toreka.pug-o.jp/baseball/): 野球カードガイド: メーカー・種類（サイン/ルーキー/シリアル/パッチ）・相場の読み方
+- [ポケモンカードガイド](https://toreka.pug-o.jp/pokemon/): ポケモンカードガイド: 旧裏・初版マーク・レアリティ・プロモ・未開封BOX保管
+- [ワンピースカードガイド](https://toreka.pug-o.jp/onepiece/): ワンピースカードガイド: レアリティ・パラレルとコミパラの違い・星マーク
+- [カード紹介コーナー](https://toreka.pug-o.jp/topics/): カード紹介コーナー: 野球・ポケモン・ワンピースで話題になった一枚を出典と確認日つきで紹介
+- [カード紹介：大谷翔平 Anime Superfractor 1/1（PSA10）](https://toreka.pug-o.jp/topics/ohtani-anime-superfractor.html): カード紹介：大谷翔平 Anime Superfractor 1/1（PSA10）
+- [カード紹介：ポケモンイラストレーター（PSA10）](https://toreka.pug-o.jp/topics/pokemon-illustrator.html): カード紹介：ポケモンイラストレーター（PSA10）
+- [カード紹介：OP-16「決戦の刻」三大将コミパラ](https://toreka.pug-o.jp/topics/onepiece-op16-sandaijo.html): カード紹介：OP-16「決戦の刻」三大将コミパラ
+- [カード紹介：30周年「赤いミュウ」R/RGBとは](https://toreka.pug-o.jp/topics/pokemon-30th-mew-rgb.html): カード紹介：30周年「赤いミュウ」R/RGBとは
+- [カード紹介：最近発売されたパックで一番高値取引されているカードまとめ](https://toreka.pug-o.jp/topics/recent-pack-top-cards.html): カード紹介：最近発売されたパックで一番高値取引されているカードまとめ
+- [PSA鑑定ガイド](https://toreka.pug-o.jp/grading/): PSA鑑定ガイド: 第三者鑑定の仕組み・料金・出し方
+- [PSA・BGS・CGC・ARSの違い](https://toreka.pug-o.jp/grading/compare.html): PSA・BGS・CGC・ARSの違い: 鑑定機関の比較
+- [トレカ相場の調べ方](https://toreka.pug-o.jp/market/): トレカ相場の調べ方: 販売・成約・買取価格の違いと調べ先の使い分け
+- [トレカの売り方](https://toreka.pug-o.jp/sell/): トレカの売り方: 買取・フリマ・オークション比較、手数料と手取り、査定の流れ
+- [フリマ出品の梱包・発送](https://toreka.pug-o.jp/sell/packing.html): フリマ出品の梱包・発送: スリーブから補強まで、状態説明の書き方
+- [カード保管とスリーブの種類](https://toreka.pug-o.jp/keep/): カード保管とスリーブの種類: 湿度・直射日光、入れ物の使い分け、未開封BOX
+- [トレカ用語集](https://toreka.pug-o.jp/words/): トレカ用語集: シリアル・1/1・パラレル・コミパラ・旧裏・PSA10など
+- [運営者情報](https://toreka.pug-o.jp/about/): 運営者情報: サイト概要
+- [プライバシーポリシー](https://toreka.pug-o.jp/privacy/): プライバシーポリシー
+- [お問い合わせ](https://toreka.pug-o.jp/contact/): お問い合わせ
