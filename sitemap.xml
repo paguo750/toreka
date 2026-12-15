@@ -199,4 +199,9 @@
     <loc>https://toreka.pug-o.jp/topics/onepiece-st37-st38.html</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
+  <url>
+    <loc>https://toreka.pug-o.jp/topics/pokepoke-ginkai-no-densetsu.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
