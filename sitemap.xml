@@ -218,4 +218,9 @@
     <loc>https://toreka.pug-o.jp/topics/onepiece-eb06-east-blue.html</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
+  <url>
+    <loc>https://toreka.pug-o.jp/topics/pokemon-30th-lottery-result.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
