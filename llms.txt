@@ -41,6 +41,6 @@
 - [トレカのフリマ出品](https://toreka.pug-o.jp/sell/flea-market-listing.html): トレカのフリマ出品: 写真・状態表記・説明文、手取り計算
 - [カード保管とスリーブの種類](https://toreka.pug-o.jp/keep/): カード保管とスリーブの種類: 湿度・直射日光、入れ物の使い分け、未開封BOX
 - [トレカ用語集](https://toreka.pug-o.jp/words/): トレカ用語集: シリアル・1/1・パラレル・コミパラ・旧裏・PSA10など
-- [運営者情報](https://toreka.pug-o.jp/about/): 運営者情報: サイト概要
+- [サイト情報](https://toreka.pug-o.jp/about/): サイト情報: サイト概要
 - [プライバシーポリシー](https://toreka.pug-o.jp/privacy/): プライバシーポリシー
 - [お問い合わせ](https://toreka.pug-o.jp/contact/): お問い合わせ
